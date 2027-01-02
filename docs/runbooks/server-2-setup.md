@@ -184,4 +184,6 @@ systemctl --failed
 
 - DHCP reservation. The IP changed after a reboot, so this is needed before
   `kubeadm init`.
-- IPv4 forwarding and containerd.
+
+IPv4 forwarding and containerd are covered in
+[container-runtime.md](container-runtime.md).
