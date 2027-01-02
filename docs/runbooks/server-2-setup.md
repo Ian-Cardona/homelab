@@ -2,6 +2,8 @@
 
 Date: 2027-01-01
 
+server-2 was renamed to `cat-lon` on 2027-01-02, and server-1 to `tinfist`.
+
 Checks and fixes done on server-2 before installing a container runtime.
 The main one: both nodes had the same `product_uuid`.
 
@@ -180,10 +182,7 @@ systemctl --failed
 | Failed services | None |
 | `product_uuid` | Still the new value |
 
-## Not done yet
+## Related
 
-- DHCP reservation. The IP changed after a reboot, so this is needed before
-  `kubeadm init`.
-
-IPv4 forwarding and containerd are covered in
-[container-runtime.md](container-runtime.md).
+- IPv4 forwarding and containerd: [container-runtime.md](container-runtime.md)
+- Fixed IP address: [static-ip.md](static-ip.md)

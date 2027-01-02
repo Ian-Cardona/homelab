@@ -2,6 +2,8 @@
 
 Date: 2027-01-02
 
+server-1 was renamed to `tinfist` on the same day.
+
 The SSD in server-1 locks up when a SMART self-test runs. It works normally
 otherwise.
 

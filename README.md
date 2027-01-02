@@ -14,8 +14,8 @@ static control-plane pods, certificate management. See
 
 | Node | Model | CPU | RAM | Disk | Role |
 |---|---|---|---|---|---|
-| server-1 | Lenovo ThinkCentre M710q Tiny | i3-7100T, 2C/4T | 8 GB | 128 GB SSD | control-plane |
-| server-2 | Lenovo ThinkCentre | TBD | TBD | TBD | worker |
+| cat-lon | Lenovo ThinkCentre M710q Tiny | TBD | 8 GB | 120 GB SSD | control-plane |
+| tinfist | Lenovo ThinkCentre M710q Tiny | i3-7100T, 2C/4T | 8 GB | 128 GB SSD | worker |
 
 Both run Ubuntu Server 26.04.1 LTS, CLI only.
 
@@ -40,11 +40,12 @@ Selection principle for the open items: lightweight tooling appropriate to
 ## Status
 
 - [x] OS installed and hardened on both nodes
-- [ ] Host prerequisites (swap, sysctls, disk)
-- [ ] containerd and runc
+- [x] Host prerequisites (swap, sysctls, disk)
+- [x] containerd and runc
+- [x] kubeadm, kubelet and kubectl
 - [ ] kubeadm init
 - [ ] CNI
-- [ ] server-2 joined
+- [ ] tinfist joined
 - [ ] Workloads
 
 ## Layout

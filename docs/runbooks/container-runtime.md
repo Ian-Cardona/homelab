@@ -13,8 +13,8 @@ Kubernetes. Run on every node, with the same versions.
 
 | Node | Status |
 |---|---|
-| server-1 | IPv4 forwarding done, runtime not installed yet |
-| server-2 | Done |
+| tinfist | Done |
+| cat-lon | Done |
 
 The steps are spread over three pages:
 
